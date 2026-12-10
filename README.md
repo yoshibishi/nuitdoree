@@ -5,3 +5,8 @@ Upload all files to the root of your GitHub Pages repository. CNAME and Roman nu
 V2.2: cobalt blue serum photography and updated campaign and discovery imagery.
 
 V2.3: revised hero and matching product photos; dedicated morning, midnight and complete collection WebP artwork.
+
+## V3.0
+Expanded rituals, philosophy, ingredient science, product guidance and FAQs. Existing photos, prices and routes retained. No new concentration or shelf-life claims added.
+
+V3.2: ingredient library, research profiles, illustrative macro textures and product cross-links. No new concentration claims.
