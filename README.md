@@ -1,3 +1,4 @@
-Nuit Dorée V3.3
+Nuit Dorée V3.5
+Upload all files to GitHub Pages. Homepage FAQs restored; science cards support direct anchor links and automatically open research details. Legacy pages retained.
 
-Upload all contents to GitHub Pages, including about/, faq/, science/ and assets/. Homepage streamlined; detailed education relocated. Existing QR routes retained.
+V3.6: Product details use a native dialog with previous/next navigation. About content is on the homepage; the old About URL redirects.
