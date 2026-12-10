@@ -1,0 +1,2 @@
+# Nuit Dorée
+Static product showcase. Upload contents to repository root, select main / root in Settings > Pages, set custom domain nuitdoree.org. No build required. Two AI product concepts and three vector packaging illustrations are provisional; original label previews are included. No prices, checkout, contact address or analytics configured. Review cosmetic claims, labeling and formulation safety before public launch. Routine is illustrative; verify compatibility. Replace provisional images as final assets become available.
