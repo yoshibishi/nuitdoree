@@ -1,2 +1,5 @@
-# Nuit Dorée
-Static product showcase. Upload contents to repository root, select main / root in Settings > Pages, set custom domain nuitdoree.org. No build required. Two AI product concepts and three vector packaging illustrations are provisional; original label previews are included. No prices, checkout, contact address or analytics configured. Review cosmetic claims, labeling and formulation safety before public launch. Routine is illustrative; verify compatibility. Replace provisional images as final assets become available.
+Nuit Dorée V2
+
+Upload all files to the root of your GitHub Pages repository. CNAME and Roman numeral QR redirects are preserved. Static HTML; no checkout or payment integration. Prices: $30/$45/$60/$70/$85. Bundle prices are proposed. AI product images are illustrative; original labels are retained. Verify ingredients, claims, packaging and sample availability before launch.
+
+V2.2: cobalt blue serum photography and updated campaign and discovery imagery.
