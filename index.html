@@ -96,6 +96,27 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;b
 .hero-photo{left:auto;width:58%;object-position:center}.hero:after{background:linear-gradient(90deg,#120d10 35%,transparent 63%)}.campaign img{display:block;width:100%;height:auto}.complete-pics img,.card img{object-fit:contain;background:#21151b}.card img{aspect-ratio:2/3}@media(max-width:800px){.hero-photo{width:100%;max-height:600px;object-fit:contain}}
 
 .sets article>img{height:auto;aspect-ratio:16/9;object-fit:contain;background:#21151b;display:block}.hero-photo{object-fit:contain}
+
+/* Unified campaign: continuous image field with a feathered text-safe edge. */
+.hero{isolation:isolate;display:grid;align-items:center;min-height:clamp(540px,49vw,800px);padding-block:64px;background:#190d16;}
+.hero-photo{position:absolute;inset:0 0 0 auto;width:82%;height:100%;max-height:none;margin:0;object-fit:cover;object-position:right center;z-index:-2;mask-image:linear-gradient(90deg,transparent 0%,#000 29%);}
+.hero:after{display:block;z-index:-1;background:linear-gradient(90deg,#190d16 0%,#190d16 12%,#190d16aa 26%,transparent 43%),linear-gradient(0deg,#120d10 0%,transparent 17%);}
+.hero-copy{z-index:1;width:100%;max-width:min(31vw,450px);margin:0;}
+.hero h1{font-size:clamp(48px,5.5vw,88px);}
+.hero p{font-size:clamp(19px,1.65vw,24px);}
+.hero .btn{background:#190d164d;}
+.hero .btn:hover{background:var(--rose);}
+@media(max-width:900px){
+.hero{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:0;padding:48px 0 0;background:#190d16;}
+.hero-copy{order:0;max-width:540px;width:100%;padding:0 24px;text-align:center;}
+.hero h1{font-size:clamp(44px,8vw,68px);}
+.hero h1 br{display:none;}
+.hero h1 br:after{content:' ';}
+.hero p{margin:18px auto 24px;}
+.hero .facts{justify-content:center;margin-top:20px;}
+.hero-photo{order:1;position:relative;inset:auto;width:100%;height:auto;max-height:none;object-fit:contain;margin:-8px 0 0;mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 92%,transparent 100%);z-index:-1;}
+.hero:after{display:none;}
+}
 </style>
 </head>
 <body>
@@ -111,9 +132,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;b
 </defs></svg>
 <main id="top">
 <section class="hero band">
-  <img class="hero-photo" src="assets/photos/hero-detail.webp" alt="All five Nuit Dorée products beneath a crescent moon" fetchpriority="high">
+  <img class="hero-photo" src="assets/photos/hero.webp" alt="All five Nuit Dorée products beneath a crescent moon" fetchpriority="high">
   <div class="hero-copy wrap" style="margin:0">
-    <span class="small eyebrow">THE ART OF SKIN RITUALS</span><h1>Nuit<br>Dorée</h1>
+    <span class="small eyebrow">THE ART OF SKIN RITUALS</span><h1>Nuit<br> Dorée</h1>
     <p>Beauty in the quiet moments. Five fragrance-free formulations, one personal ritual.</p>
     <a class="btn" href="#collection">Discover the collection</a>
     <div class="facts small"><span>Fragrance-free</span><span>Peptide serums</span><span>Made in small batches</span></div>
@@ -161,7 +182,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;b
   </div>
 </section>
 
-<section class="band campaign"><div class="wrap"><img src="assets/photos/hero.webp" alt="Nuit Dorée full collection beneath a crescent moon" loading="lazy"></div></section><section id="coffrets" class="band"><div class="wrap"><div class="lead"><h2>Les Coffrets</h2><p>Discover the collection, or make the ritual your own.</p></div><div class="sets"><article><img src="assets/photos/discovery.webp" alt="Discovery set packaging concept" loading="lazy"><h3>Le Coffret Découverte</h3><p>Five 10 mL samples</p><strong>$65</strong></article><article><img src="assets/photos/rituel-matin.webp" alt="Le Rituel du Matin: Rosée, Soie, Éclat and Velours" loading="lazy"><h3>Le Rituel du Matin</h3><p>Rosée, Soie, Éclat, Velours</p><strong>$195</strong> <del>$220</del></article><article><img src="assets/photos/rituel-minuit.webp" alt="Le Rituel de Minuit: Rosée, Minuit and Velours" loading="lazy"><h3>Le Rituel de Minuit</h3><p>Rosée, Minuit, Velours</p><strong>$165</strong> <del>$185</del></article><article><img src="assets/photos/collection-complete.webp" alt="La Collection Complète: all five full-size products" loading="lazy"><h3>La Collection Complète</h3><p>All five full-size products</p><strong>$250</strong> <del>$290</del></article></div></div></section><section class="band closing ritual">
+<section class="band campaign"><div class="wrap"><img src="assets/photos/hero-detail.webp" alt="Nuit Dorée full collection beneath a crescent moon" loading="lazy"></div></section><section id="coffrets" class="band"><div class="wrap"><div class="lead"><h2>Les Coffrets</h2><p>Discover the collection, or make the ritual your own.</p></div><div class="sets"><article><img src="assets/photos/discovery.webp" alt="Discovery set packaging concept" loading="lazy"><h3>Le Coffret Découverte</h3><p>Five 10 mL samples</p><strong>$65</strong></article><article><img src="assets/photos/rituel-matin.webp" alt="Le Rituel du Matin: Rosée, Soie, Éclat and Velours" loading="lazy"><h3>Le Rituel du Matin</h3><p>Rosée, Soie, Éclat, Velours</p><strong>$195</strong> <del>$220</del></article><article><img src="assets/photos/rituel-minuit.webp" alt="Le Rituel de Minuit: Rosée, Minuit and Velours" loading="lazy"><h3>Le Rituel de Minuit</h3><p>Rosée, Minuit, Velours</p><strong>$165</strong> <del>$185</del></article><article><img src="assets/photos/collection-complete.webp" alt="La Collection Complète: all five full-size products" loading="lazy"><h3>La Collection Complète</h3><p>All five full-size products</p><strong>$250</strong> <del>$290</del></article></div></div></section><section class="band closing ritual">
   <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><use href="#moon"/></svg>
   <h2>The art of the night ritual</h2>
   <a class="btn" href="#collection">Explore the five</a>
